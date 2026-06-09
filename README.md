@@ -51,3 +51,4 @@ The research platform itself is the deliverable. Any future hypothesis in this m
 ## License
 
 MIT
+# prediction-bot-research
