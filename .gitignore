@@ -1,0 +1,11 @@
+*.db
+*.csv
+*.csv.gz
+.env
+__pycache__/
+*.pyc
+venv/
+data/
+logs/
+*.log
+research/out/
