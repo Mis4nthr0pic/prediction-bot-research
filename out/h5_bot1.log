@@ -1,0 +1,28 @@
+================================================================================================
+  H5 BOT#1 TEARDOWN — 774 bets inside our 9845-round window
+  distinct epochs bet: 774 (7.9% of rounds) | median stake 0.057 BNB
+
+  ── headline ── win 47.67% vs pool-implied 46.8% (skill +0.9 pts) | ROI/bet -1.05% | net -8.1u | p(skill)=0.3274
+
+  ── 2. SELECTION: picked vs unpicked rounds (features we could see) ──
+  prior_vol12      picked med    0.075  vs unpicked    0.082
+  prior_pool       picked med    2.024  vs unpicked    1.892
+  prior_skew       picked med    0.046  vs unpicked    0.048
+  prior_absmove    picked med    0.061  vs unpicked    0.068
+  streak_len       picked med    2.000  vs unpicked    1.000
+  bet-hours (UTC) top5: [(17, 44), (11, 40), (21, 40), (23, 40), (7, 39)] of 769
+
+  ── 3. WIN PREDICTORS within its picks (the 3-pt signal hunt) ──
+  cell                      n   win%  impl%  skill     ROI       p   p.adj
+  prior_vol12<med         384  49.5%  46.3%  +3.1   +3.1%   0.118   0.314
+  prior_vol12>=med        385  46.0%  47.3%  -1.3   -5.1%   0.716   0.770
+  prior_pool<med          384  46.6%  46.5%  +0.1   -3.0%   0.504   0.770
+  prior_pool>=med         385  48.8%  47.1%  +1.7   +0.9%   0.267   0.534
+  prior_skew<med          384  45.6%  47.1%  -1.5   -6.8%   0.745   0.770
+  prior_skew>=med         385  49.9%  46.5%  +3.4   +4.8%   0.102   0.314
+  prior_absmove<med       384  49.7%  46.2%  +3.6   +4.1%   0.088   0.314
+  prior_absmove>=med      385  45.7%  47.5%  -1.7   -6.1%   0.770   0.770
+
+  NOTE: fin_share is what bot1 saw (it bets last) — descriptive of ITS
+  behavior. Any rule WE deploy must come from section-2/3 features only.
+================================================================================================

@@ -1,0 +1,24 @@
+================================================================================
+  rounds_cache export: 9845 resolved rounds (478542–488386)
+  epoch gaps: 0 | UP 50.58% | zero-pool rows 2586 | bad-price rows 0 | outcome/price mismatches 0
+  pool BNB: med 1.79 | p10 0.99 | p90 3.18
+  lock(t)==close(t-1) on contiguous pairs: 9844/9844 (100.0%) — timing-model check
+
+  DB tables:
+    backtest_log                3361 rows
+    backtest_results              11 rows
+    bankroll_snapshots             0 rows
+    bet_history                    0 rows
+    bot_state                      0 rows
+    pool_backtest_results         13 rows
+    pool_snapshots                 4 rows
+    rounds_cache                9845 rows
+    snipe_paper                    2 rows
+    sqlite_sequence                3 rows
+    strategies                     0 rows
+    strategy_log                   0 rows
+    whale_snapshots                0 rows
+
+  pool_snapshots (pre-lock): 4 total, 2 resolved
+  snipe_paper resolved real picks: 1
+================================================================================
